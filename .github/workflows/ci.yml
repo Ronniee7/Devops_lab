@@ -41,11 +41,14 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           python -m pip install -r requirements-dev.txt
+          python -m pip install -r requirements.txt
+          
 
       - name: Verify required dependencies
         run: |
           python -m pip show SQLAlchemy
           python -m pip show alembic
+          python -m pip show psycopg
           python -c "import sqlalchemy; print('SQLAlchemy:', sqlalchemy.__version__)"
 
       - name: Check dependency consistency
