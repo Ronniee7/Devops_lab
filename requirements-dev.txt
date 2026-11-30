@@ -233,6 +233,3 @@ websockets==17.4
 wheel==0.48.0
     # via pip-tools
 
-# The following packages are considered to be unsafe in a requirements file:
-# pip
-# setuptools
